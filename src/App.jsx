@@ -6,7 +6,7 @@ function App() {
     fetch(url, {
       method: "POST",
       headers: { "Content-Type": "application/x-www-form-urlencoded" },
-      body: `Date=${e.target.date.value}&Name=${e.target.name.value}&Email=${e.target.email.value}&Gender=${e.target.gender.value}`,
+      body: `Date=${e.target.date.value}&Name= ${e.target.name.value}&Email=${e.target.email.value}&Gender=${e.target.gender.value}`,
     })
       .then((res) => res.text())
       .then((data) => {
@@ -16,15 +16,21 @@ function App() {
   };
   return (
     <>
-      <h1>Welcome, Lovers</h1>
-      <p>Never forget to track your expenses 😜</p>
-      <form onSubmit={handleSubmit}>
-        <input type="date" name="date" placeholder="Date" />
-        <input type="text" name="name" placeholder="Name" />
-        <input type="text" name="email" placeholder="Email" />
-        <input type="text" name="gender" placeholder="Gender" />
-        <button>Add</button>
-      </form>
+      <div className="">
+        <h1 className="text-4xl">Welcome, Lovers</h1>
+        <p>Never forget to track your expenses 😜</p>
+        <form onSubmit={handleSubmit}>
+          <input type="date" name="date" placeholder="Date" />
+          <br />
+          <input type="text" name="name" placeholder="Shoppee" />
+          <br />
+          <input type="text" name="email" placeholder="Email" />
+          <br />
+          <input type="text" name="gender" placeholder="Gender" />
+          <br />
+          <button>Add</button>
+        </form>
+      </div>
     </>
   );
 }
